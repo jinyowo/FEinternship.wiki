@@ -1,1 +1,1 @@
-Welcome to the FEinternship wiki!
+wiki는 매일 회고록을 작성하는 용도로 사용합니다.
